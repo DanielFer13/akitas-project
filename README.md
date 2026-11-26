@@ -69,10 +69,10 @@ As regras ficam no banco e não apenas no navegador, então não dá para burlá
 
 ## Tecnologias
 
-- **Front-end:** HTML, CSS e JavaScript puro (sem framework e sem etapa de build)
-- **Banco de dados e API:** [Supabase](https://supabase.com) (PostgreSQL) acessado pela Data API com `fetch`
-- **Segurança:** Row Level Security (RLS) e funções `security definer`
-- **Hospedagem:** GitHub Pages, com deploy automático por GitHub Actions
+- **Front-end:** HTML, CSS e JavaScript puro (sem framework e sem etapa de build).
+- **Banco de dados e API:** [Supabase](https://supabase.com) (PostgreSQL) acessado pela Data API com `fetch`.
+- **Segurança:** Row Level Security (RLS) e funções `security definer`.
+- **Hospedagem:** GitHub Pages, com deploy automático por GitHub Actions.
 
 ---
 
@@ -166,10 +166,10 @@ Serviços, barbeiros, turnos e limite de vagas ficam na função `config_agendam
 
 - A tabela `agendamentos` tem RLS ativado. Visitantes **não conseguem** consultar, editar ou excluir reservas diretamente.
 - O site só acessa o banco pelas funções públicas:
-  - `config_agendamentos()` – serviços, barbeiros, turnos e limite
-  - `config_creditos()` – crédito do rodapé
-  - `vagas_agendamentos(data)` – devolve apenas **contagens** de vagas, sem nomes nem telefones
-  - `criar_agendamento(...)` – valida e salva a reserva
+  - `config_agendamentos()` – serviços, barbeiros, turnos e limite.
+  - `config_creditos()` – crédito do rodapé.
+  - `vagas_agendamentos(data)` – devolve apenas **contagens** de vagas, sem nomes nem telefones.
+  - `criar_agendamento(...)` – valida e salva a reserva.
 - A administração das reservas é feita pelo painel do Supabase. Não existe painel administrativo público no site.
 - O antigo `agendamentos.json` e o banco `.db` da versão anterior não são usados e não foram migrados.
 
